@@ -2,7 +2,7 @@
 
 Can we predict which credit card clients will default on next month's payment? This project builds and compares two classification models in R on 30,000 Taiwanese credit card clients, and tests whether the difference in their performance is statistically significant.
 
-📄 **[View the full report](analysis/credit-card-default.md)**
+📄 **[View the full report](credit-card-default.md)**
 
 ---
 
