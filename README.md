@@ -17,7 +17,7 @@ Can we predict which credit card clients will default on next month's payment? T
 - **Top predictors:** *[e.g., most recent repayment status, credit limit, bill amount]*
 - **Takeaway:** *[one sentence a hiring manager can remember, e.g. "Random Forest caught more defaulters at the same false-alarm rate, which matters because a missed default costs more than a declined good customer."]*
 
-![ROC comparison](figures/roc_comparison.png)
+![ROC comparison](roc-comparison.png)
 
 ---
 
